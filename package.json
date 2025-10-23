@@ -1,0 +1,36 @@
+{
+  "name": "test",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .js,.ts,.vue --fix",
+    "format": "prettier --write \"**/*.{js,ts,vue,css,scss,json,md}\"",
+    "type-check": "vue-tsc --noEmit",
+    "check:all": "npm run lint && npm run format && npm run type-check",
+    "lint:check": "eslint . --ext .js,.ts,.vue",
+    "format:check": "prettier --check \"**/*.{js,ts,vue,css,scss,json,md}\""
+  },
+  "dependencies": {
+    "pinia": "^3.0.3",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "@typescript-eslint/eslint-plugin": "^8.46.2",
+    "@typescript-eslint/parser": "^8.46.2",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/eslint-config-typescript": "^14.6.0",
+    "@vue/tsconfig": "^0.8.1",
+    "eslint": "^9",
+    "eslint-define-config": "^2.1.0",
+    "eslint-plugin-vue": "^10.5.1",
+    "prettier": "^3.3.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7",
+    "vue-tsc": "^3.1.0"
+  }
+}
